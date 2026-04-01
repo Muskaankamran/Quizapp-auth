@@ -1,0 +1,98 @@
+body {
+    margin: 0;
+    font-family: 'Poppins', Arial;
+    background: url("./images/background.jpg") no-repeat center center/cover;
+    min-height: 100vh;
+}
+
+/* Navbar */
+.navbar {
+    background: rgba(0, 100, 0, 0.6);
+    /* soft green transparent */
+    padding: 12px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    backdrop-filter: blur(8px);
+}
+
+.navbar span {
+    color: #ffffff;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+/* Profile button */
+.dropdown button {
+    background: #ffffff;
+    border: none;
+    padding: 6px 10px;
+    border-radius: 50px;
+    cursor: pointer;
+}
+
+/* Container */
+.container {
+    text-align: center;
+    margin-top: 40px;
+}
+
+/* Quiz Card */
+#container,
+#result-container {
+    background: rgba(255, 255, 255, 0.9);
+    /* soft glass effect */
+    width: 380px;
+    margin: auto;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+/* Question */
+h3 {
+    color: #2e7d32;
+    /* green tone */
+}
+
+/* Buttons */
+button {
+    
+    width: 90%;
+    margin: 10px auto;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    background: linear-gradient(135deg, #66bb6a, #43a047);
+    color: white;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* Hover */
+button:hover {
+    background: linear-gradient(135deg, #ffb74d, #ff7043);
+    /* flower orange */
+    transform: scale(1.05);
+}
+
+
+
+/* Score */
+#score {
+    font-size: 22px;
+    color: #388e3c;
+    font-weight: bold;
+}
+
+/* Result buttons */
+#result-container button {
+    background: linear-gradient(135deg, #4caf50, #2e7d32);
+}
+
+/* Profile image */
+#profileImg {
+    border-radius: 50%;
+    border: 2px solid white;
+}

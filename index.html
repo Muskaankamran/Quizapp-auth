@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Login Signup</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- Buttons -->
+        <button onclick="showLogin()">Login</button>
+        <button onclick="showSignup()">Signup</button>
+
+        <!-- Login Form -->
+        <div id="loginForm">
+            <h2>Login</h2>
+            <input type="email" placeholder="email" id="loginEmail"><br>
+            <input type="password" placeholder="Password" id="loginPass"><br>
+            <button onclick="login()">Login</button>
+        </div>
+
+        <!-- Signup Form -->
+        <div id="signupForm" style="display:none;">
+            <h2>Signup</h2>
+            <input type="text" placeholder="Username" id="signupUser"><br>
+            <input type="email" placeholder="email" id="signupEmail"><br>
+            <input type="password" placeholder="Password" id="signupPass"><br>
+            <button onclick="signup()">Signup</button>
+        </div>
+
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
